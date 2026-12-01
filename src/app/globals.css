@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Klicks brand: interface uses orange, black and white only.
+   Status colours (green / yellow / red) are for health and deadlines, always with a word. */
+@theme {
+  --color-klicks-orange: #DE583A;
+  --color-klicks-orange-dark: #B8432A;
+  --color-klicks-black: #202020;
+  --color-klicks-black-2: #2C2C2C;
+  --color-klicks-white: #F8F8F8;
+  --color-klicks-muted: #5A5A5A;
+  --color-klicks-muted-light: #B5B5B5;
+  --color-klicks-line: #E6E6E6;
+
+  --color-status-good: #1F9D55;
+  --color-status-good-bg: #DCF3E3;
+  --color-status-good-text: #14532D;
+  --color-status-warn: #E0A800;
+  --color-status-warn-bg: #FCEFC7;
+  --color-status-warn-text: #6B4E00;
+  --color-status-bad: #D93B3B;
+  --color-status-bad-bg: #FADBD8;
+  --color-status-bad-text: #8A1C1C;
+
+  --font-display: var(--font-archivo), Arial, sans-serif;
+  --font-sans: var(--font-inter), Arial, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-klicks-white);
+  color: var(--color-klicks-black);
+  font-family: var(--font-sans);
+}
